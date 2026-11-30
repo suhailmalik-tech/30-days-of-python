@@ -10,3 +10,10 @@ a
 n
 g
 e
+
+
+
+This is a sample text.
+it has many vowels.
+every third one becomes uppercase.
+Output

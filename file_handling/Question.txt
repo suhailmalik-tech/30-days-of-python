@@ -1,4 +1,4 @@
-The ⁠​‌‌​‌​​‌​‌​‌‌​​‌‌‌​‌‌‌​​​‌‌​​‌‌​⁠first line of the input file has an integer z. Each of the following lines has one character. Print every character after some spaces, so that the characters make a zigzag: the first character has 0 spaces before it, the next one has 1, then 2, and so on up to z - 1 spaces, and then the number of spaces goes down again by 1 each time to 0, then goes up again, and so on. For z = 1 there are no spaces at all.
+Q1. - The ⁠​‌‌​‌​​‌​‌​‌‌​​‌‌‌​‌‌‌​​​‌‌​​‌‌​⁠first line of the input file has an integer z. Each of the following lines has one character. Print every character after some spaces, so that the characters make a zigzag: the first character has 0 spaces before it, the next one has 1, then 2, and so on up to z - 1 spaces, and then the number of spaces goes down again by 1 each time to 0, then goes up again, and so on. For z = 1 there are no spaces at all.
 
 For z = 3 the numbers of spaces are 0, 1, 2, 1, 0, 1, 2, 1, 0, ...
 
@@ -35,4 +35,24 @@ e
 n
  g
   e
+
+Q2 - The ⁠​‌‌​‌​​‌​‌​‌‌​​‌‌‌​‌‌‌​​​‌‌​​‌‌​⁠first line of the input file has an integer k. The lines after it are text. Count the vowels (a, e, i, o, u, in capital or small letters) of that text from its beginning to its end, without starting again on a new line. Print the text with every k-th vowel as a capital letter and all the other vowels as small letters. Every other character stays as it is. The first line, which has k, is not printed.
+
+NOTE: This is a file based question. The input is in the file input.txt, in the same folder as your program (its name is also in the variable filename of the starter code). Read it with open(filename) and print the result with print().
+
+Your task
+Write a complete program that reads the input file and prints the result.
+
+Example
+Input file input.txt
+
+3
+This is a sample text.
+it has many vowels.
+every third one becomes uppercase.
+Output
+
+This is A sample tExt.
+it has mAny vowels.
+Every third One becOmes uppErcase.
 
